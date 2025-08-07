@@ -6,7 +6,7 @@ from PIL import Image
 import io
 
 # ============ Gemini Setup ============
-genai.configure(api_key="AIzaSyCYRNzF4FJr_OOW1waL1NUKr6gh_MIRPFE")
+genai.configure(api_key=st.secrets["apikey"])
 gmodel = genai.GenerativeModel("gemini-2.5-pro", 
                               generation_config={"temperature": 0.4})
 
